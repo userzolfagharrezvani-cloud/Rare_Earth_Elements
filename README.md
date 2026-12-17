@@ -102,3 +102,7 @@ Submit corrections with DOI/publisher evidence. Lessons must distinguish establi
 
 - [Lesson 08 — Characterization and Analytical Methods for REEs](08_Characterization/Lesson_08_Characterization_and_Analytical_Methods_for_REEs.md)
 - [REE characterization references and analytical resources](11_References/REE_Characterization_References.md)
+
+
+## Recent review literature | مرورهای جدید ۲۰۲۴–۲۰۲۶
+- [Recent REE Reviews (2024–2026)](11_References/Recent_REE_Reviews_2024-2026.md) — Curated DOI-linked reviews, including recent *Chemical Society Reviews* papers and the 2026 Jamal Kazmi review on rare-earth chemistry in halide perovskites.
